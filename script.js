@@ -329,8 +329,14 @@ function renderTools(p) {
   if (certs.length) {
     const short = (n) => n.replace(/ Specialization$/, '').replace('Natural Language Processing', 'NLP');
     const years = [...new Set(certs.map((c) => c.date.slice(-4)))].join('–');
+    const link = (c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(short(c.name))}</a>`;
+    const specs = certs.filter((c) => / Specialization$/.test(c.name));
+    const courses = certs.filter((c) => !/ Specialization$/.test(c.name));
+    const parts = [];
+    if (specs.length) parts.push(`${specs.map(link).join(' · ')} Specializations`);
+    if (courses.length) parts.push(`${courses.map(link).join(' · ')} course${courses.length > 1 ? 's' : ''}`);
     lines.push(`<li class="cert-line"><span>Coursera · ${esc(certs[0].issuer)} (${esc(years)})</span>
-      ${certs.map((c) => `<a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(short(c.name))}</a>`).join(' · ')} Specializations</li>`);
+      ${parts.join(' · ')}</li>`);
   }
   $('#certs').innerHTML = lines.join('');
 }
