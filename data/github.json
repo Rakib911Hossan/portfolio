@@ -15,6 +15,16 @@
   ],
   "repos": [
     {
+      "name": "portfolio",
+      "url": "https://github.com/Rakib911Hossan/portfolio",
+      "description": "Personal research portfolio — rakibhossan.com",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-10T17:56:30Z",
+      "topics": []
+    },
+    {
       "name": "securegate-ai-pentest",
       "url": "https://github.com/Rakib911Hossan/securegate-ai-pentest",
       "description": null,
@@ -22,16 +32,6 @@
       "stars": 0,
       "forks": 0,
       "pushed_at": "2026-12-10T13:22:29Z",
-      "topics": []
-    },
-    {
-      "name": "portfolio",
-      "url": "https://github.com/Rakib911Hossan/portfolio",
-      "description": "Personal research portfolio — rakibhossan.com",
-      "language": "HTML",
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-09T16:18:47Z",
       "topics": []
     },
     {
@@ -298,5 +298,5 @@
       "topics": []
     }
   ],
-  "updated": "2026-12-10T17:56:15+00:00"
+  "updated": "2026-12-11T19:16:27+00:00"
 }
